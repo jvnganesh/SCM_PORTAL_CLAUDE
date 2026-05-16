@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(where node *)",
+      "Bash(where npm *)",
+      "Bash(where winget *)",
+      "Bash(cd \"c:/Users/2444813/OneDrive - Cognizant/Desktop/SCM-Portal/\" && rm -f config.js config.example.js && ls -la)"
+    ],
+    "additionalDirectories": [
+      "c:\\Users\\2444813\\OneDrive - Cognizant\\Desktop\\SCM-Portal"
+    ]
+  }
+}

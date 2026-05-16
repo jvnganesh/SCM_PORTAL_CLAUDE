@@ -1,0 +1,10 @@
+# Local API key — never commit
+.env
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo

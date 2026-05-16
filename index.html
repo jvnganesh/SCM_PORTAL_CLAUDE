@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SCM Portal | Supply Chain Management Knowledge Hub</title>
+  <meta name="description" content="A professional knowledge portal covering supply chain management concepts, processes, tools, KPIs, and a built-in AI assistant." />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header class="nav">
+    <div class="nav__inner">
+      <a href="#hero" class="nav__brand">
+        <span class="nav__logo">SCM</span>
+        <span class="nav__brand-text">Portal</span>
+      </a>
+      <button class="nav__toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav__menu">
+        <a href="#overview">Overview</a>
+        <a href="#flow">SCM Flow</a>
+        <a href="#processes">Processes</a>
+        <a href="#tools">Tools</a>
+        <a href="#glossary">Glossary</a>
+        <a href="#kpis">KPIs</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="hero" class="hero">
+    <div class="hero__bg" aria-hidden="true"></div>
+    <div class="hero__content">
+      <p class="hero__eyebrow">Supply Chain Management</p>
+      <h1 class="hero__title">From raw material to customer, <span>orchestrated end-to-end.</span></h1>
+      <p class="hero__sub">
+        Supply Chain Management is the integrated planning, sourcing, manufacturing, and delivery of
+        goods and services. Explore the processes, technologies, and metrics that turn a network of
+        suppliers, warehouses, and partners into a competitive advantage.
+      </p>
+      <div class="hero__cta">
+        <a href="#overview" class="btn btn--primary">Start Exploring</a>
+        <a href="#kpis" class="btn btn--ghost">View KPIs</a>
+      </div>
+      <div class="hero__stats">
+        <div><strong>7</strong><span>Flow Stages</span></div>
+        <div><strong>6</strong><span>Core Processes</span></div>
+        <div><strong>10+</strong><span>Industry Tools</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 1: Overview -->
+  <section id="overview" class="section reveal">
+    <div class="section__head">
+      <span class="section__kicker">01</span>
+      <h2>SCM Overview</h2>
+      <p>The strategic backbone of every product business.</p>
+    </div>
+    <div class="overview">
+      <div class="overview__lead">
+        <p>
+          <strong>Supply Chain Management (SCM)</strong> is the design and management of all activities
+          involved in sourcing, procurement, conversion, and logistics. It spans every partner — suppliers,
+          manufacturers, logistics providers, distributors, retailers — and every flow of material,
+          information, and money that connects them.
+        </p>
+        <p>
+          A well-run supply chain is not just a back-office function. It directly shapes
+          <strong>customer experience</strong>, <strong>working capital</strong>, <strong>margin</strong>,
+          and <strong>resilience</strong>. Companies that excel here deliver faster, hold less inventory,
+          and absorb disruptions without breaking promises to customers.
+        </p>
+      </div>
+      <div class="overview__cards">
+        <div class="ov-card">
+          <h3>Why it matters</h3>
+          <p>SCM costs typically account for 60–90% of cost of goods sold. Even small efficiency gains compound into significant margin and cash flow improvements.</p>
+        </div>
+        <div class="ov-card">
+          <h3>Strategic levers</h3>
+          <p>Network design, supplier diversification, demand sensing, automation, and end-to-end visibility all shape how a supply chain performs under pressure.</p>
+        </div>
+        <div class="ov-card">
+          <h3>Modern challenges</h3>
+          <p>Geopolitical risk, ESG compliance, shorter product lifecycles, and customer expectations for same-day delivery are reshaping how supply chains are built.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 2: SCM Flow -->
+  <section id="flow" class="section reveal section--alt">
+    <div class="section__head">
+      <span class="section__kicker">02</span>
+      <h2>End-to-End SCM Flow</h2>
+      <p>From raw material extraction to the customer's hands — and back, when needed.</p>
+    </div>
+
+    <div class="flow">
+      <svg class="flow__svg" viewBox="0 0 1200 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="End-to-end supply chain flow diagram">
+        <defs>
+          <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+            <path d="M0,0 L10,5 L0,10 z" fill="#ff6b35" />
+          </marker>
+          <linearGradient id="boxGrad" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#1a365d" />
+            <stop offset="100%" stop-color="#0a2540" />
+          </linearGradient>
+        </defs>
+
+        <!-- Forward flow -->
+        <g class="flow__nodes">
+          <g class="flow__node" transform="translate(20,90)">
+            <rect width="140" height="80" rx="10" fill="url(#boxGrad)" />
+            <text x="70" y="36" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">Raw Materials</text>
+            <text x="70" y="56" text-anchor="middle" fill="#cbd5e1" font-size="11">Mining · Farming</text>
+          </g>
+          <g class="flow__node" transform="translate(190,90)">
+            <rect width="140" height="80" rx="10" fill="url(#boxGrad)" />
+            <text x="70" y="36" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">Supplier</text>
+            <text x="70" y="56" text-anchor="middle" fill="#cbd5e1" font-size="11">Components · Parts</text>
+          </g>
+          <g class="flow__node" transform="translate(360,90)">
+            <rect width="140" height="80" rx="10" fill="url(#boxGrad)" />
+            <text x="70" y="36" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">Manufacturer</text>
+            <text x="70" y="56" text-anchor="middle" fill="#cbd5e1" font-size="11">Assembly · QC</text>
+          </g>
+          <g class="flow__node" transform="translate(530,90)">
+            <rect width="140" height="80" rx="10" fill="url(#boxGrad)" />
+            <text x="70" y="36" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">Warehouse</text>
+            <text x="70" y="56" text-anchor="middle" fill="#cbd5e1" font-size="11">Storage · Picking</text>
+          </g>
+          <g class="flow__node" transform="translate(700,90)">
+            <rect width="140" height="80" rx="10" fill="url(#boxGrad)" />
+            <text x="70" y="36" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">Distributor</text>
+            <text x="70" y="56" text-anchor="middle" fill="#cbd5e1" font-size="11">Regional Hubs</text>
+          </g>
+          <g class="flow__node" transform="translate(870,90)">
+            <rect width="140" height="80" rx="10" fill="url(#boxGrad)" />
+            <text x="70" y="36" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">Retailer</text>
+            <text x="70" y="56" text-anchor="middle" fill="#cbd5e1" font-size="11">Stores · E-commerce</text>
+          </g>
+          <g class="flow__node" transform="translate(1040,90)">
+            <rect width="140" height="80" rx="10" fill="#ff6b35" />
+            <text x="70" y="36" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">Customer</text>
+            <text x="70" y="56" text-anchor="middle" fill="#fff" font-size="11">End User</text>
+          </g>
+        </g>
+
+        <!-- Forward arrows -->
+        <g stroke="#ff6b35" stroke-width="2.5" fill="none" marker-end="url(#arrow)">
+          <line x1="160" y1="130" x2="188" y2="130" />
+          <line x1="330" y1="130" x2="358" y2="130" />
+          <line x1="500" y1="130" x2="528" y2="130" />
+          <line x1="670" y1="130" x2="698" y2="130" />
+          <line x1="840" y1="130" x2="868" y2="130" />
+          <line x1="1010" y1="130" x2="1038" y2="130" />
+        </g>
+
+        <!-- Reverse flow label -->
+        <g>
+          <path d="M 1110 170 Q 1110 230 600 230 Q 90 230 90 170" stroke="#94a3b8" stroke-width="2" stroke-dasharray="6 5" fill="none" marker-end="url(#arrow)" />
+          <text x="600" y="252" text-anchor="middle" fill="#64748b" font-size="12" font-weight="600">Reverse Logistics · Returns · Recycling</text>
+        </g>
+
+        <!-- Top label -->
+        <text x="600" y="40" text-anchor="middle" fill="#0a2540" font-size="14" font-weight="700" letter-spacing="2">FORWARD FLOW &nbsp;→&nbsp; MATERIAL · INFORMATION · CASH</text>
+      </svg>
+
+      <div class="flow__legend">
+        <div><span class="dot dot--navy"></span> Tier in the chain</div>
+        <div><span class="dot dot--orange"></span> End customer</div>
+        <div><span class="dot dot--gray"></span> Reverse logistics path</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 3: Key Processes -->
+  <section id="processes" class="section reveal">
+    <div class="section__head">
+      <span class="section__kicker">03</span>
+      <h2>Key SCM Processes</h2>
+      <p>The six functional pillars that every supply chain organization runs.</p>
+    </div>
+
+    <div class="grid grid--3">
+      <article class="process-card">
+        <div class="process-card__icon">P</div>
+        <h3>Procurement</h3>
+        <p>Sourcing, supplier selection, contract negotiation, and purchase order management. Covers strategic sourcing, supplier relationship management (SRM), and tactical buying.</p>
+        <ul>
+          <li>RFx events (RFI, RFP, RFQ)</li>
+          <li>Supplier onboarding &amp; risk</li>
+          <li>PO &amp; invoice processing</li>
+        </ul>
+      </article>
+
+      <article class="process-card">
+        <div class="process-card__icon">I</div>
+        <h3>Inventory Management</h3>
+        <p>Determining what to stock, how much, and where. Balances service levels against holding costs through reorder points, safety stock, and ABC/XYZ classification.</p>
+        <ul>
+          <li>Cycle counting &amp; reconciliation</li>
+          <li>Safety stock &amp; reorder point</li>
+          <li>Slow / obsolete inventory control</li>
+        </ul>
+      </article>
+
+      <article class="process-card">
+        <div class="process-card__icon">D</div>
+        <h3>Demand Planning</h3>
+        <p>Forecasting future demand using historical data, market signals, and promotions. Feeds the Sales &amp; Operations Planning (S&amp;OP) cycle that aligns supply with expected demand.</p>
+        <ul>
+          <li>Statistical &amp; ML forecasting</li>
+          <li>S&amp;OP / IBP cycles</li>
+          <li>Promotion &amp; new-product planning</li>
+        </ul>
+      </article>
+
+      <article class="process-card">
+        <div class="process-card__icon">L</div>
+        <h3>Logistics &amp; Transportation</h3>
+        <p>Physical movement of goods between nodes — inbound, outbound, and inter-warehouse. Includes mode selection, carrier management, route optimization, and freight audit.</p>
+        <ul>
+          <li>Mode &amp; carrier selection</li>
+          <li>Route optimization</li>
+          <li>Freight audit &amp; payment</li>
+        </ul>
+      </article>
+
+      <article class="process-card">
+        <div class="process-card__icon">O</div>
+        <h3>Order Fulfillment</h3>
+        <p>From order capture to delivery. Includes order management, allocation, pick-pack-ship, and last-mile delivery — the process that most directly shapes customer experience.</p>
+        <ul>
+          <li>Order orchestration (OMS)</li>
+          <li>Pick · Pack · Ship</li>
+          <li>Last-mile &amp; delivery tracking</li>
+        </ul>
+      </article>
+
+      <article class="process-card">
+        <div class="process-card__icon">R</div>
+        <h3>Returns / Reverse Logistics</h3>
+        <p>Handling product flows from customer back to the network — returns, repairs, refurbishment, recycling, and disposal. Increasingly important for ESG and circular economy goals.</p>
+        <ul>
+          <li>RMA &amp; return authorization</li>
+          <li>Refurbish · Resell · Recycle</li>
+          <li>Warranty &amp; recall management</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <!-- Section 4: Tools & Technologies -->
+  <section id="tools" class="section reveal section--alt">
+    <div class="section__head">
+      <span class="section__kicker">04</span>
+      <h2>Tools &amp; Technologies</h2>
+      <p>The technology stack that powers a modern supply chain.</p>
+    </div>
+
+    <div class="grid grid--3">
+      <div class="tool-card">
+        <h3>SAP</h3>
+        <p class="tool-card__tag">ERP · Core System</p>
+        <p>The enterprise ERP backbone. SCM-relevant modules include <strong>MM</strong> (Materials Management), <strong>SD</strong> (Sales &amp; Distribution), <strong>PP</strong> (Production Planning), <strong>WM/EWM</strong> (Warehouse), and <strong>IBP</strong> (Integrated Business Planning).</p>
+      </div>
+      <div class="tool-card">
+        <h3>Coupa</h3>
+        <p class="tool-card__tag">Spend &amp; Procurement</p>
+        <p>Cloud-based spend management platform for source-to-pay (S2P) — sourcing events, contracts, requisitions, POs, invoicing, and supplier risk in a single workflow.</p>
+      </div>
+      <div class="tool-card">
+        <h3>Oracle SCM Cloud</h3>
+        <p class="tool-card__tag">ERP · Cloud Suite</p>
+        <p>End-to-end cloud SCM suite covering procurement, manufacturing, inventory, order management, planning, and logistics, tightly integrated with Oracle Fusion ERP.</p>
+      </div>
+      <div class="tool-card">
+        <h3>Salesforce</h3>
+        <p class="tool-card__tag">CRM · Order Capture</p>
+        <p>Primarily CRM, but increasingly part of the supply chain at the demand edge — order capture, customer service for fulfillment issues, and B2B commerce.</p>
+      </div>
+      <div class="tool-card">
+        <h3>Power BI</h3>
+        <p class="tool-card__tag">Analytics · BI</p>
+        <p>The reporting layer for most SCM organizations. Used to build dashboards for inventory health, OTIF, supplier scorecards, freight spend, and S&amp;OP review decks.</p>
+      </div>
+      <div class="tool-card">
+        <h3>ServiceNow</h3>
+        <p class="tool-card__tag">Workflow · ITSM</p>
+        <p>Workflow automation for supply chain ops — supplier onboarding, exception management, returns triage, and integration of SCM tickets with IT and finance approvals.</p>
+      </div>
+      <div class="tool-card">
+        <h3>EDI</h3>
+        <p class="tool-card__tag">Integration · B2B</p>
+        <p>Electronic Data Interchange — the standard for B2B transactional documents (850 PO, 855 PO ack, 856 ASN, 810 invoice). Still the backbone of trading-partner communication.</p>
+      </div>
+      <div class="tool-card">
+        <h3>WMS</h3>
+        <p class="tool-card__tag">Warehouse Execution</p>
+        <p>Warehouse Management Systems (Manhattan, Blue Yonder, SAP EWM) manage receiving, putaway, picking, packing, and shipping at the four walls of a DC.</p>
+      </div>
+      <div class="tool-card">
+        <h3>TMS</h3>
+        <p class="tool-card__tag">Transportation</p>
+        <p>Transportation Management Systems (Oracle TMS, Manhattan, MercuryGate, Blue Yonder) handle load planning, carrier selection, tendering, tracking, and freight settlement.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 5: Glossary -->
+  <section id="glossary" class="section reveal">
+    <div class="section__head">
+      <span class="section__kicker">05</span>
+      <h2>Key Terms &amp; Glossary</h2>
+      <p>The acronyms and terminology you'll hear every day on the floor.</p>
+    </div>
+
+    <div class="glossary">
+      <div class="g-item"><dt>PO</dt><dd><strong>Purchase Order.</strong> Buyer's formal commitment to a supplier specifying items, quantities, prices, and terms.</dd></div>
+      <div class="g-item"><dt>GR</dt><dd><strong>Goods Receipt.</strong> The transaction confirming physical receipt of goods against a PO into inventory.</dd></div>
+      <div class="g-item"><dt>GRN</dt><dd><strong>Goods Receipt Note.</strong> The document generated at GR, used to reconcile against the PO and invoice (3-way match).</dd></div>
+      <div class="g-item"><dt>SLA</dt><dd><strong>Service Level Agreement.</strong> Contractual performance commitment — e.g., 98% on-time delivery, 24-hour response.</dd></div>
+      <div class="g-item"><dt>KPI</dt><dd><strong>Key Performance Indicator.</strong> A quantifiable measure of how well an objective is being met (e.g., OTIF, Fill Rate).</dd></div>
+      <div class="g-item"><dt>3PL</dt><dd><strong>Third-Party Logistics.</strong> An outsourced provider that handles warehousing, transportation, or fulfillment on behalf of a shipper.</dd></div>
+      <div class="g-item"><dt>BOM</dt><dd><strong>Bill of Materials.</strong> The hierarchical list of components, sub-assemblies, and raw materials needed to make a finished product.</dd></div>
+      <div class="g-item"><dt>MRP</dt><dd><strong>Material Requirements Planning.</strong> The calculation that converts demand and BOMs into time-phased purchase and production orders.</dd></div>
+      <div class="g-item"><dt>ERP</dt><dd><strong>Enterprise Resource Planning.</strong> The integrated system of record for finance, procurement, manufacturing, and inventory (SAP, Oracle, Microsoft D365).</dd></div>
+      <div class="g-item"><dt>Lead Time</dt><dd>Total elapsed time from order placement to delivery — includes supplier, transit, and processing time.</dd></div>
+      <div class="g-item"><dt>Safety Stock</dt><dd>Buffer inventory held to protect service levels against variability in demand and supply.</dd></div>
+      <div class="g-item"><dt>ASN</dt><dd><strong>Advance Shipping Notice.</strong> Electronic notification (EDI 856) from supplier of shipment contents and ETA.</dd></div>
+      <div class="g-item"><dt>SKU</dt><dd><strong>Stock Keeping Unit.</strong> The unique identifier for a sellable item at a given location.</dd></div>
+      <div class="g-item"><dt>MOQ</dt><dd><strong>Minimum Order Quantity.</strong> The smallest quantity a supplier will accept on a single order.</dd></div>
+      <div class="g-item"><dt>EOQ</dt><dd><strong>Economic Order Quantity.</strong> The order size that minimizes the sum of ordering and holding costs.</dd></div>
+      <div class="g-item"><dt>S&amp;OP</dt><dd><strong>Sales &amp; Operations Planning.</strong> Monthly cross-functional cycle that reconciles demand, supply, finance, and strategy.</dd></div>
+    </div>
+  </section>
+
+  <!-- Section 6: KPIs -->
+  <section id="kpis" class="section reveal section--alt">
+    <div class="section__head">
+      <span class="section__kicker">06</span>
+      <h2>Metrics &amp; KPIs</h2>
+      <p>How supply chain performance is actually measured.</p>
+    </div>
+
+    <div class="grid grid--3">
+      <div class="kpi-card">
+        <div class="kpi-card__metric">OTIF</div>
+        <h3>On-Time In-Full</h3>
+        <p>% of orders delivered both on the promised date <em>and</em> in the requested quantity. The single most-watched customer service metric — typical target: 95%+.</p>
+        <p class="kpi-card__formula">OTIF = (Orders delivered OT &amp; IF) ÷ Total orders</p>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-card__metric">Fill Rate</div>
+        <h3>Line / Unit Fill Rate</h3>
+        <p>% of demand satisfied from available stock without backorder. Measured at the line, unit, or order level. Strongly tied to inventory policy and safety stock sizing.</p>
+        <p class="kpi-card__formula">Fill Rate = Units shipped ÷ Units ordered</p>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-card__metric">Inv Turnover</div>
+        <h3>Inventory Turnover</h3>
+        <p>How many times inventory cycles through in a period. Higher turnover means more efficient working capital — but can risk stockouts if pushed too far.</p>
+        <p class="kpi-card__formula">Turnover = COGS ÷ Average Inventory</p>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-card__metric">DOH</div>
+        <h3>Days On Hand</h3>
+        <p>How many days of forward demand current inventory can cover. The inverse of turnover, expressed in time. Used heavily in S&amp;OP and inventory health reviews.</p>
+        <p class="kpi-card__formula">DOH = (Inventory ÷ Avg daily COGS)</p>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-card__metric">POR</div>
+        <h3>Perfect Order Rate</h3>
+        <p>% of orders delivered on time, complete, undamaged, and with correct documentation. The strictest end-to-end service metric — typically 80–90% even at top performers.</p>
+        <p class="kpi-card__formula">POR = OT × Complete × Damage-free × Doc-accurate</p>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-card__metric">CCC</div>
+        <h3>Cash-to-Cash Cycle</h3>
+        <p>Days between paying suppliers and collecting from customers. A core finance/SCM joint metric — shorter is better for working capital.</p>
+        <p class="kpi-card__formula">CCC = DIO + DSO − DPO</p>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-card__metric">Forecast Accuracy</div>
+        <h3>MAPE / Bias</h3>
+        <p>How close demand forecasts come to actual sales. MAPE measures error magnitude; bias measures systematic over- or under-forecasting.</p>
+        <p class="kpi-card__formula">MAPE = mean(|Actual − Forecast| ÷ Actual)</p>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-card__metric">Cost / Unit</div>
+        <h3>Logistics Cost per Unit</h3>
+        <p>Total logistics spend (freight + warehousing + handling) divided by units shipped. The headline efficiency metric tracked by logistics leaders.</p>
+        <p class="kpi-card__formula">Cost / Unit = Total log. spend ÷ Units shipped</p>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-card__metric">Supplier OTD</div>
+        <h3>Supplier On-Time Delivery</h3>
+        <p>% of supplier shipments arriving on or before the agreed date. Anchors supplier scorecards and feeds inbound performance reviews.</p>
+        <p class="kpi-card__formula">Supplier OTD = OT receipts ÷ Total receipts</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 7: Contact -->
+  <section id="contact" class="section reveal">
+    <div class="section__head">
+      <span class="section__kicker">07</span>
+      <h2>Contact</h2>
+      <p>Questions, feedback, or interested in collaborating on supply chain projects? Get in touch.</p>
+    </div>
+
+    <div class="contact">
+      <div class="contact__card">
+        <div class="contact__avatar">
+          <img src="profile-pic18.png" alt="Venkata Naga Ganesh Jujhavarapu" />
+        </div>
+        <h3>Venkata Naga Ganesh Jujhavarapu</h3>
+        <p class="contact__tag">Builder of this SCM Portal</p>
+
+        <div class="contact__links">
+          <a class="contact__link" href="mailto:jvnganesh@gmail.com">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+              <polyline points="22,6 12,13 2,6"></polyline>
+            </svg>
+            <div>
+              <span>Email</span>
+              <strong>jvnganesh@gmail.com</strong>
+            </div>
+          </a>
+
+          <a class="contact__link" href="https://www.linkedin.com/in/jvn-ganesh-30504477/" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true">
+              <path d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.95v5.66H9.36V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.26 2.37 4.26 5.45v6.29zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0z"></path>
+            </svg>
+            <div>
+              <span>LinkedIn</span>
+              <strong>jvn-ganesh-30504477</strong>
+            </div>
+          </a>
+
+          <a class="contact__link" href="https://github.com/jvnganesh/" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true">
+              <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.87-1.54-3.87-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.7 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.07 11.07 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.43-2.7 5.41-5.27 5.69.41.36.77 1.05.77 2.12 0 1.53-.01 2.77-.01 3.14 0 .31.21.68.8.56C20.21 21.39 23.5 17.08 23.5 12 23.5 5.65 18.35.5 12 .5z"></path>
+            </svg>
+            <div>
+              <span>GitHub</span>
+              <strong>github.com/jvnganesh</strong>
+            </div>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <div>
+        <span class="nav__logo">SCM</span>
+        <span class="nav__brand-text">Portal</span>
+      </div>
+      <p>A learning portal for supply chain practitioners. Built with an AI assistant powered by Claude.</p>
+    </div>
+  </footer>
+
+  <!-- Chat: floating button + panel -->
+  <button id="chatToggle" class="chat-fab" aria-label="Open SCM Assistant" aria-expanded="false">
+    <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+    </svg>
+    <span class="chat-fab__label">Ask SCM Assistant</span>
+  </button>
+
+  <aside id="chatPanel" class="chat-panel" aria-hidden="true" aria-label="SCM Assistant chat">
+    <header class="chat-panel__header">
+      <div class="chat-panel__title">
+        <div class="chat-panel__avatar">AI</div>
+        <div>
+          <h3>SCM Assistant</h3>
+          <p>Powered by Claude · Supply chain Q&amp;A</p>
+        </div>
+      </div>
+      <button id="chatClose" class="chat-panel__close" aria-label="Close chat">&times;</button>
+    </header>
+
+    <div id="chatMessages" class="chat-panel__messages" aria-live="polite">
+      <div class="msg msg--bot">
+        <div class="msg__bubble">
+          Hi! I'm your SCM Assistant. Ask me about procurement, inventory, logistics, ERP systems, KPIs, or anything else in the supply chain world.
+        </div>
+      </div>
+    </div>
+
+    <form id="chatForm" class="chat-panel__form" autocomplete="off">
+      <input
+        id="chatInput"
+        type="text"
+        placeholder="Ask about SCM, SAP, OTIF, MRP..."
+        aria-label="Type your message"
+        maxlength="2000"
+        required
+      />
+      <button type="submit" id="chatSend" aria-label="Send message">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="22" y1="2" x2="11" y2="13"></line>
+          <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+        </svg>
+      </button>
+    </form>
+  </aside>
+
+  <div id="chatBackdrop" class="chat-backdrop" hidden></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
